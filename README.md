@@ -13,8 +13,6 @@
 
 # 💗 CALCULADORA RT 🩵
 
-> 🚧 Implementación terminada; faltan las pruebas finales para marcar cada funcionalidad como completada.
-
 ## 📖 Descripción general
 **CALCULADORA RT** es una calculadora de consola hecha en Python. Muestra un menú de colores (rosa, negro y celeste con efecto *glitch*), pide los datos, valida que sean correctos y muestra el resultado. Puedes hacer todas las operaciones que quieras sin reiniciar el programa y consultar un historial de lo que calculaste.
 
@@ -24,21 +22,21 @@ Ampliar la calculadora de las clases anteriores con nuevas operaciones matemáti
 ## 📊 Tabla de operaciones y estados
 | N.º | Funcionalidad | Tipo | Estado |
 |:---:|---|---|---|
-| 1 | Potencia | Obligatoria | 🛠️ En desarrollo |
-| 2 | Módulo | Obligatoria | 🛠️ En desarrollo |
-| 3 | Raíz cuadrada | Obligatoria | 🛠️ En desarrollo |
-| 4 | Porcentaje | Obligatoria | 🛠️ En desarrollo |
-| 5 | Valor absoluto | Obligatoria | 🛠️ En desarrollo |
-| 6 | Factorial | Obligatoria | 🛠️ En desarrollo |
-| 7 | Promedio | Obligatoria | 🛠️ En desarrollo |
-| 8 | Redondeo | Obligatoria | 🛠️ En desarrollo |
-| 9 | Validación de entradas | Obligatoria | 🛠️ En desarrollo |
-| 10 | División por cero | Obligatoria | 🛠️ En desarrollo |
-| 11 | Mejorar el menú | Obligatoria | 🛠️ En desarrollo |
-| 12 | Repetir operaciones | Obligatoria | 🛠️ En desarrollo |
-| 13 | Historial de operaciones | Adicional | 🛠️ En desarrollo |
-| 14 | Limpiar historial | Adicional | 🛠️ En desarrollo |
-| 15 | Mejorar documentación | Adicional | 🛠️ En desarrollo |
+| 1 | Potencia | Obligatoria | ✅ Completada y probada |
+| 2 | Módulo | Obligatoria | ✅ Completada y probada |
+| 3 | Raíz cuadrada | Obligatoria | ✅ Completada y probada |
+| 4 | Porcentaje | Obligatoria | ✅ Completada y probada |
+| 5 | Valor absoluto | Obligatoria | ✅ Completada y probada |
+| 6 | Factorial | Obligatoria | ✅ Completada y probada |
+| 7 | Promedio | Obligatoria | ✅ Completada y probada |
+| 8 | Redondeo | Obligatoria | ✅ Completada y probada |
+| 9 | Validación de entradas | Obligatoria | ✅ Completada y probada |
+| 10 | División por cero | Obligatoria | ✅ Completada y probada |
+| 11 | Mejorar el menú | Obligatoria | ✅ Completada y probada |
+| 12 | Repetir operaciones | Obligatoria | ✅ Completada y probada |
+| 13 | Historial de operaciones | Adicional | ✅ Completada y probada |
+| 14 | Limpiar historial | Adicional | ✅ Completada y probada |
+| 15 | Mejorar documentación | Adicional | ✅ Completada y probada |
 
 > Además, el menú incluye las operaciones básicas **suma, resta, multiplicación y división** como base de la calculadora.
 
@@ -198,5 +196,5 @@ Se usan solo **2 archivos Python** (`calculadora.py` y `operaciones.py`).
 ## 👩‍💻 Autor
 
 **Tracy Venecia Rojas Portugal**
-Materia: SIS2420B · Docente: Ing. Saúl Serrudo Condori
+Docente: Ing. Saúl Serrudo Condori · Auxiliar: Fernando Morales Flores
 GitHub: [@NadaDeNadax](https://github.com/NadaDeNadax)
