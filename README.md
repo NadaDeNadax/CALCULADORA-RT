@@ -14,7 +14,7 @@
 # 💗 CALCULADORA RT 🩵
 
 ## 📖 Descripción general
-**CALCULADORA RT** es una calculadora de consola hecha en Python. Muestra un menú de colores (rosa, negro y celeste con efecto *glitch*), pide los datos, valida que sean correctos y muestra el resultado. Puedes hacer todas las operaciones que quieras sin reiniciar el programa y consultar un historial de lo que calculaste.
+**CALCULADORA RT** es una calculadora de consola hecha en Python. Muestra un menú, pide los datos, valida que sean correctos y muestra el resultado. Puedes hacer todas las operaciones que quieras sin reiniciar el programa y consultar un historial de lo que calculaste.
 
 ## 🎯 Objetivo
 Ampliar la calculadora de las clases anteriores con nuevas operaciones matemáticas, validaciones y un menú claro, usando **GitHub Issues** para organizar las tareas, **Git** para registrar los cambios y **Markdown** para documentar el proyecto.
@@ -165,7 +165,7 @@ Primer número: abc
 Primer número:
 ```
 
-**Redondeo y historial**
+**Redondeo e historial**
 ```
 Elige una opción: 12
 Número a redondear (Enter = último resultado 3.33333333333):
