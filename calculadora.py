@@ -16,6 +16,7 @@ Para ejecutar:  python calculadora.py
 import math
 import os
 import random
+import re
 
 import operaciones
 
@@ -107,9 +108,18 @@ def preguntar(mensaje):
 def leer_numero(mensaje, permitir_vacio=False):
     """Pide un número y vuelve a preguntar hasta que sea válido."""
     while True:
-        texto = preguntar(mensaje).replace(",", ".")  # acepta 3,5 y 3.5
-        if texto == "" and permitir_vacio:
+        crudo = preguntar(mensaje)
+        if crudo == "" and permitir_vacio:
             return None
+        if "_" in crudo:
+            mostrar_error("Entrada no válida: no uses guion bajo (_) en los números.")
+            continue
+        if re.fullmatch(r"[+-]?[1-9]\d{0,2}(,\d{3})+", crudo):
+            mostrar_error(
+                "Entrada ambigua: ¿1,500 es 1.5 o 1500? Escribe 1.5 o 1500 (sin separador de miles)."
+            )
+            continue
+        texto = crudo.replace(",", ".")  # acepta 3,5 y 3.5
         try:
             numero = float(texto)
         except ValueError:
